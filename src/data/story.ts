@@ -2,7 +2,7 @@ export type Who='jiwoo'|'dohyun'|'serin'|'teacher';
 export type Section='home'|'portal'|'chat'|'board'|'people'|'report'|'teacher';
 export type MissionKey='circle'|'necklace'|'code'|'arrange'|'choose'|'inclusion'|'partition'|'pigeon';
 export type Artifact={id:string;title:string;type:string;date:string;step:number;tags:string[];body:string[];quote:string;mission?:MissionKey;author?:string};
-export type Event={key:string;kind:'attempt'|'unlock'|'read';value:string;correct?:boolean;misconception?:string;time:number};
+export type Event={key:string;kind:'attempt'|'unlock'|'read';value:string;correct?:boolean;misconception?:string;reason?:string;explanation?:string;time:number};
 export type State={agent:string;step:number;view:Section;read:string[];unlocked:MissionKey[];notes:string[];events:Event[];hints:Record<string,number>;chat:string[];start:number;done:boolean;endingSeen:boolean;sound:boolean};
 export const cast:{id:Who;name:string;role:string;img:string;bio:string}[]=[
 {id:'jiwoo',name:'서지우',role:'청람고 조사단장',img:'/characters/seo-jiwoo.png',bio:'발견한 사실과 추측을 분리하는 데 능숙하다. 2026년 사건 조사를 이끈다.'},
